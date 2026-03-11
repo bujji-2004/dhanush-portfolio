@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush H R | Aspiring Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Dhanush H R, Information Science Student & Aspiring Software Developer.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Ambient Light Background -->
+    <div class="ambient-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Data Network Background -->
+    <canvas id="network-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo">DHR.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#resume">Timeline</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <section id="home" class="hero">
+                <div class="container hero-container">
+                    <div class="hero-content">
+                        <div class="hero-badge reveal-fade"><i class="fa-solid fa-code"></i> Open To Opportunities</div>
+                        <p class="hero-greeting reveal-fade">Hello, I am</p>
+                        <h1 class="hero-title reveal-text">Dhanush H R</h1>
+                        <h2 class="hero-role reveal-fade">
+                            <span class="highlight-gradient">Software Developer</span><br>
+                            & Info Science Student
+                        </h2>
+                        <p class="hero-subtitle reveal-fade">Building scalable, efficient, and user-centric software
+                            solutions. Passionate about solving complex problems through elegant architecture.</p>
+
+                        <div class="hero-cta reveal-fade">
+                            <a href="#projects" class="btn glass-btn">Explore My Work</a>
+                            <a href="#contact" class="btn text-btn">Let's Connect <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="about" class="about">
+                <div class="container">
+                    <div class="about-grid">
+                        <div class="about-text glass-card interactive-card">
+                            <h2 class="section-title">Profile <span class="highlight-gradient">Summary</span></h2>
+                            <p class="about-description">
+                                I am a highly motivated Information Science undergraduate with hands-on experience in
+                                full-stack development, automated evaluation systems, and security-focused applications.
+                                My engineering philosophy revolves around building scalable, efficient, and user-centric
+                                software solutions while continuously learning.
+                            </p>
+                            <p class="about-description mt-3">
+                                I am actively seeking internship and entry-level software development roles to
+                                contribute my problem-solving abilities and grow alongside a dynamic team.
+                            </p>
+                        </div>
+                        <div class="about-visual">
+                            <div class="resume-preview-card glass-card interactive-card" id="open-resume-btn">
+                                <div class="resume-header">
+                                    <div class="resume-icon-badge">
+                                        <i class="fa-solid fa-file-pdf"></i>
+                                    </div>
+                                    <div class="resume-title-content">
+                                        <h3>Dhanush_HR_Resume.pdf</h3>
+                                        <p>128 KB <span>•</span> Updated recently</p>
+                                    </div>
+                                </div>
+                                <div class="resume-doc-body">
+                                    <div class="skeleton-line title"></div>
+                                    <div class="skeleton-line text"></div>
+                                    <div class="skeleton-line text short"></div>
+                                    <div class="skeleton-line section"></div>
+                                    <div class="skeleton-line text"></div>
+                                    <div class="skeleton-line text short"></div>
+                                    <div class="skeleton-line section"></div>
+                                    <div class="skeleton-line text"></div>
+                                </div>
+                                <div class="resume-overlay">
+                                    <span class="btn glass-btn view-resume-btn"><i class="fa-solid fa-eye"></i> View
+                                        Full Resume</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="skills-section">
+                <div class="container">
+                    <h2 class="section-title text-center">Technical <span class="highlight-gradient">Arsenal</span></h2>
+
+                    <div class="skills-category-wrapper">
+                        <h3 class="category-header">Core Languages</h3>
+                        <div class="tech-grid">
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-java tech-icon colored-icon" style="color: #f89820;"></i>
+                                <span>Java</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-python tech-icon colored-icon" style="color: #3776ab;"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-file-code tech-icon colored-icon" style="color: #00599c;"></i>
+                                <span>C++</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-js tech-icon colored-icon" style="color: #f7df1e;"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-html5 tech-icon colored-icon" style="color: #e34f26;"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-css3-alt tech-icon colored-icon" style="color: #1572b6;"></i>
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+
+                        <h3 class="category-header">Databases & Frameworks</h3>
+                        <div class="tech-grid">
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-database tech-icon colored-icon" style="color: #4479a1;"></i>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-database tech-icon colored-icon" style="color: #003b57;"></i>
+                                <span>SQLite</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-pepper-hot tech-icon colored-icon" style="color: #ffffff;"></i>
+                                <span>Flask</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-android tech-icon colored-icon" style="color: #3ddc84;"></i>
+                                <span>Android Studio</span>
+                            </div>
+                        </div>
+
+                        <h3 class="category-header">Tools & Concepts</h3>
+                        <div class="tech-grid">
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-diagram-project tech-icon gradient-icon"></i>
+                                <span>DSA</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-brain tech-icon gradient-icon"></i>
+                                <span>Machine Learning</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-solid fa-chart-line tech-icon gradient-icon"></i>
+                                <span>Data Analytics</span>
+                            </div>
+                            <div class="tech-card glass-card interactive-card">
+                                <i class="fa-brands fa-github tech-icon colored-icon" style="color: #ffffff;"></i>
+                                <span>GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="resume" class="resume">
+                <div class="container">
+                    <h2 class="section-title text-center">My <span class="highlight-gradient">Journey</span></h2>
+
+                    <div class="resume-grid">
+                        <!-- Experience & Certs -->
+                        <div class="resume-column">
+                            <h3 class="column-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+                            <div class="timeline">
+                                <div class="timeline-item glass-card interactive-card">
+                                    <div class="timeline-dot glow"></div>
+                                    <div class="timeline-date highlight-gradient">Currently <br>Enrolled</div>
+                                    <h4 class="timeline-title">Data Science Intern</h4>
+                                    <p class="timeline-subtitle">Kodnest</p>
+                                    <p class="timeline-text">Engaged in hands-on data science projects, learning and
+                                        applying machine learning algorithms and data analytics techniques to solve
+                                        real-world problems.</p>
+                                </div>
+                            </div>
+
+                            <h3 class="column-title mt-top"><i class="fa-solid fa-certificate"></i> Certifications</h3>
+                            <div class="certifications-list">
+                                <div class="cert-item glass-card interactive-card">
+                                    <div class="cert-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                                    <div>
+                                        <h4>IBM Data Science</h4>
+                                        <p>Professional Certification</p>
+                                    </div>
+                                </div>
+                                <div class="cert-item glass-card interactive-card">
+                                    <div class="cert-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                                    <div>
+                                        <h4>Cisco Data Analytics Essentials</h4>
+                                        <p>Professional Certification</p>
+                                    </div>
+                                </div>
+                                <div class="cert-item glass-card interactive-card">
+                                    <div class="cert-icon-wrap"><i class="fa-solid fa-award"></i></div>
+                                    <div>
+                                        <h4>SkillBuild Machine Learning</h4>
+                                        <p>Professional Certification</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Education -->
+                        <div class="resume-column">
+                            <h3 class="column-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                            <div class="timeline">
+                                <div class="timeline-item glass-card interactive-card">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">2022 – 2026</div>
+                                    <h4 class="timeline-title">B.E. in Information Science</h4>
+                                    <p class="timeline-subtitle">New Horizon College of Engineering</p>
+                                    <p class="timeline-text"><strong>CGPA:</strong> 8.10<br><strong>Coursework:</strong>
+                                        Data Structures, Algorithms, Machine Learning.</p>
+                                </div>
+
+                                <div class="timeline-item glass-card interactive-card">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">2020 – 2022</div>
+                                    <h4 class="timeline-title">Pre-University (2nd PUC)</h4>
+                                    <p class="timeline-subtitle">New Horizon Pre-University College</p>
+                                    <p class="timeline-text"><strong>Score:</strong> 74%</p>
+                                </div>
+
+                                <div class="timeline-item glass-card interactive-card">
+                                    <div class="timeline-dot"></div>
+                                    <div class="timeline-date">2018 – 2020</div>
+                                    <h4 class="timeline-title">10th Grade</h4>
+                                    <p class="timeline-subtitle">South East Asian Educational Trust</p>
+                                    <p class="timeline-text"><strong>Score:</strong> 88%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="projects">
+                <div class="container">
+                    <h2 class="section-title text-center">Featured <span class="highlight-gradient">Projects</span></h2>
+
+                    <div class="project-grid">
+
+                        <div class="project-card glass-card interactive-card">
+                            <div class="project-indicator"></div>
+                            <div class="project-header">
+                                <div class="project-icon-box"><i class="fa-solid fa-clipboard-check"></i></div>
+                                <h3>E-VAL</h3>
+                            </div>
+                            <h4 class="project-subtitle">Automated Evaluation & Assessment System</h4>
+                            <ul class="project-details">
+                                <li>Built a scalable web system to automate student evaluations, reducing manual effort
+                                    through automated scoring.</li>
+                                <li>Implemented role-based access for evaluators and students to ensure secure
+                                    workflows.</li>
+                                <li>Generated performance analytics and reports to identify learning gaps accurately.
+                                </li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Web Development</span>
+                                <span>Automation</span>
+                                <span>Analytics</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card glass-card interactive-card">
+                            <div class="project-indicator" style="background: var(--accent-2);"></div>
+                            <div class="project-header">
+                                <div class="project-icon-box"
+                                    style="color: var(--accent-2); border-color: rgba(138, 43, 226, 0.3); background: rgba(138, 43, 226, 0.05);">
+                                    <i class="fa-solid fa-chart-line"></i></div>
+                                <h3>Habit Tracker</h3>
+                            </div>
+                            <h4 class="project-subtitle" style="color: var(--accent-2);">Real-time Tracking Application
+                            </h4>
+                            <ul class="project-details">
+                                <li>Developed a real-time habit tracking app using Flask and MySQL with a responsive UI.
+                                </li>
+                                <li>Implemented weekly and monthly progress visualization using interactive charts.</li>
+                                <li>Enabled users to analyze habit trends and improve long-term consistency effectively.
+                                </li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Flask</span>
+                                <span>MySQL</span>
+                                <span>Data Viz</span>
+                            </div>
+                        </div>
+
+                        <div class="project-card glass-card interactive-card">
+                            <div class="project-indicator" style="background: var(--accent-3);"></div>
+                            <div class="project-header">
+                                <div class="project-icon-box"
+                                    style="color: var(--accent-3); border-color: rgba(255, 0, 127, 0.3); background: rgba(255, 0, 127, 0.05);">
+                                    <i class="fa-solid fa-shield-halved"></i></div>
+                                <h3>RAT Detection</h3>
+                            </div>
+                            <h4 class="project-subtitle" style="color: var(--accent-3);">Remote Access Trojan Detection
+                            </h4>
+                            <ul class="project-details">
+                                <li>Designed a security solution to detect Remote Access Trojans using heuristic
+                                    analysis.</li>
+                                <li>Utilized SHA-256 hashing to accurately identify and flag malicious files.</li>
+                                <li>Displayed scan results and threat levels through a streamlined and simple dashboard.
+                                </li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Cybersecurity</span>
+                                <span>Python</span>
+                                <span>SHA-256</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="contact">
+                <div class="container">
+                    <div class="contact-wrapper glass-card interactive-card">
+                        <div class="contact-header text-center">
+                            <h2 class="section-title">Get In <span class="highlight-gradient">Touch</span></h2>
+                            <p>I'm always open to discussing internship opportunities, software roles, or exciting
+                                projects.</p>
+                        </div>
+
+                        <div class="contact-details-grid">
+                            <a href="mailto:dhanushshetty610@gmail.com?subject=Opportunity&body=Hi%20Dhanush,"
+                                class="contact-box interactive-card">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <h4>Email</h4>
+                                <p>dhanushshetty610@gmail.com</p>
+                            </a>
+
+                            <a href="tel:+917483552437" class="contact-box interactive-card">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <h4>Phone</h4>
+                                <p>+91-7483552437</p>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/dhanush-hr/" target="_blank"
+                                class="contact-box interactive-card">
+                                <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                                <h4>LinkedIn</h4>
+                                <p>Connect on LinkedIn</p>
+                            </a>
+
+                            <a href="https://github.com/bujji-2004" target="_blank"
+                                class="contact-box interactive-card">
+                                <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                                <h4>GitHub</h4>
+                                <p>View Repositories</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="container text-center">
+                    <p>&copy; 2026 Dhanush H R. Engineered with precision.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Resume Modal Overlay -->
+    <div id="resume-modal" class="modal-overlay">
+        <div class="modal-content glass-card">
+            <button id="close-resume" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="resume-iframe-wrapper">
+                <iframe src="dhanush_H_R.pdf" frameborder="0"></iframe>
+            </div>
+            <div class="modal-actions">
+                <a href="dhanush_H_R.pdf" download class="btn glass-btn"><i class="fa-solid fa-download"></i> Download
+                    PDF</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP / Lenis / Three.js plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.35/dist/lenis.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>

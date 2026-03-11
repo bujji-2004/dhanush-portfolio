@@ -1,0 +1,14 @@
+[build]
+  # No build command needed for a raw HTML/CSS/JS static site
+  command = ""
+  
+  # The directory to deploy. '.' means the current root directory where index.html is located
+  publish = "."
+
+# Optional: Add headers for security and caching
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
